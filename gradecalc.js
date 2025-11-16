@@ -13,7 +13,7 @@
          document.writeln("Social Science : "+ss+"<br/>");
          let totalmarks=tamil+english+maths+science+ss;
          alert("The total marks of 5 subject is :" +totalmarks);
-         document.writeln("The total marks of 5 subject is :" +totalmarks);
+         document.writeln("The total marks of 5 subject is :" +totalmarks+"<br/>");
        let average=(totalmarks)/5;
        alert("The average of 5 subject is :"+average);
           
